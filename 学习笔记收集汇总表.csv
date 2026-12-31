@@ -1,0 +1,4 @@
+﻿序号,学号,姓名,班级,目标编号,学习目标,笔记标题,笔记链接,完成日期,备注
+1,【请填写学号】,【请填写姓名】,数据科学2401,O1,深入理解 OS Kernel 进程管理的原理或实现,O1 进程管理学习笔记,https://github.com/hao-hao-wang/os-kernel-notes-2026fall/blob/main/notes/O1-%E8%BF%9B%E7%A8%8B%E7%AE%A1%E7%90%86-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md,2026-12-31,含进程状态、调度算法、同步互斥、死锁及 Linux 实现对照
+2,【请填写学号】,【请填写姓名】,数据科学2401,O2,深入理解 OS Kernel 存储器与虚拟存储管理的原理或实现,O2 存储器与虚拟存储管理学习笔记,https://github.com/hao-hao-wang/os-kernel-notes-2026fall/blob/main/notes/O2-%E5%AD%98%E5%82%A8%E5%99%A8%E4%B8%8E%E8%99%9A%E6%8B%9F%E5%AD%98%E5%82%A8-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md,2026-12-31,含分页/分段、TLB、缺页、页面置换、抖动及 Linux 实现对照
+3,【请填写学号】,【请填写姓名】,数据科学2401,O3,深入理解 OS Kernel 文件系统管理的原理或实现,O3 文件系统管理学习笔记,https://github.com/hao-hao-wang/os-kernel-notes-2026fall/blob/main/notes/O3-%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md,2026-12-31,含物理结构、目录与链接、空间管理、VFS、磁盘调度及 Linux 实现对照
